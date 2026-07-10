@@ -34,6 +34,9 @@ body{background:var(--off-white);color:var(--text);font-family:'Open Sans',sans-
 /* legend */
 .legend-strip{max-width:980px;margin:-40px auto 0;padding:0 24px;position:relative;z-index:5}
 .runway-note{max-width:980px;margin:14px auto 0;padding:0 24px;text-align:center;font-size:12px;color:var(--muted);line-height:1.6}
+.runway-note a{color:var(--navy);font-weight:700;text-decoration:underline}
+.closer-cta{display:inline-block;margin-top:26px;position:relative;background:var(--yellow);color:var(--navy-dark);font-family:'Nunito',sans-serif;font-weight:800;font-size:13px;padding:12px 26px;border-radius:30px;text-decoration:none}
+.closer-cta:hover{background:#F5DC66}
 .legend-card{background:#fff;border-radius:16px;box-shadow:0 12px 34px rgba(8,61,120,0.14);padding:18px 26px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:center}
 .legend-item{display:flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;color:var(--text)}
 .legend-swatch{width:13px;height:13px;border-radius:4px;flex-shrink:0}
@@ -112,7 +115,7 @@ body{background:var(--off-white);color:var(--text);font-family:'Open Sans',sans-
     <div class="legend-item"><span class="legend-swatch sw-vision"></span>The vision, needs tooling to build</div>
   </div>
 </div>
-<div class="runway-note">This map shows the full eleven month case, the reference version when there's a long runway. A booking made next week or in three months compresses the same skeleton rather than needing a different one, see "Working across different lead times" in the Playbook.</div>
+<div class="runway-note">This map shows the full eleven month case, the reference version when there's a long runway. A booking made next week or in three months compresses the same skeleton rather than needing a different one, see "Working across different lead times" in the <a href="https://robshammond-dot.github.io/T4TCRMplaybook/" target="_blank" rel="noopener">CRM Playbook</a>.</div>
 
 <div class="main">
   <div class="spine-wrap">
@@ -240,6 +243,7 @@ body{background:var(--off-white);color:var(--text);font-family:'Open Sans',sans-
       <div class="closer-stat"><div class="num">7</div><div class="lbl">Journey phases</div></div>
       <div class="closer-stat"><div class="num">35+</div><div class="lbl">Touchpoints mapped</div></div>
     </div>
+    <a class="closer-cta" href="https://robshammond-dot.github.io/T4TCRMplaybook/" target="_blank" rel="noopener">See the full CRM Playbook &rarr;</a>
   </div>
 </div>
 
